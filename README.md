@@ -1,6 +1,7 @@
 # SynthGemini
 
 A modular, control-voltage (CV) software synthesizer written in **C# (.NET 11)** using authentic **Eurorack voltage conventions**, a zero-allocation block-based DSP engine, low-latency **NAudio WASAPI** audio output, and an interactive **Dear ImGui** modular rack UI.
+<img width="1850" height="892" alt="image" src="https://github.com/user-attachments/assets/c0638de8-0884-4d67-a08e-32fc519351e4" />
 
 ---
 

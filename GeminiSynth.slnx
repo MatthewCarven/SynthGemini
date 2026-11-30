@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GeminiSynth.Console/GeminiSynth.Console.csproj" />
+    <Project Path="src/GeminiSynth.Core/GeminiSynth.Core.csproj" />
+    <Project Path="src/GeminiSynth.Desktop/GeminiSynth.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GeminiSynth.Tests/GeminiSynth.Tests.csproj" />
+  </Folder>
+</Solution>

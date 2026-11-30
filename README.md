@@ -3,7 +3,7 @@
 A modular, control-voltage (CV) software synthesizer written in **C# (.NET 11)** using authentic **Eurorack voltage conventions**, a zero-allocation block-based DSP engine, low-latency **NAudio WASAPI** audio output, and an interactive **Dear ImGui** modular rack UI.
 <img width="1850" height="892" alt="image" src="https://github.com/user-attachments/assets/c0638de8-0884-4d67-a08e-32fc519351e4" />
 <img width="1115" height="628" alt="image" src="https://github.com/user-attachments/assets/97a5f1af-5f74-4f26-b0f9-8a279f8e23c5" />
-
+Gui Binary https://drive.google.com/file/d/1dgN5z3ivjCW0YSWKS7eSfkcunl54z69C/view?usp=sharing
 ---
 
 ## Features
